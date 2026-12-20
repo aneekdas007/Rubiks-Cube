@@ -43,7 +43,7 @@ No installation or build process is required.
 1. Clone this repository:
 
    ```bash
-   git clone <repository-url>
+   git clone <[repository-url](https://github.com/aneekdas007/Rubiks-Cube)>
    ```
 
 2. Open the project folder.
