@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<title>Cube</title>
+</head>
+<body>
+	<div class="heading">Rubik's Cube</div>
+
+	<div class="cube" id="cube">
+		<div class="piece">
+			<div class="faces front"></div>
+			<div class="faces back"></div>
+			<div class="faces left"></div>
+			<div class="faces right"></div>
+			<div class="faces top"></div>
+			<div class="faces bottom"></div>
+		</div>
+	</div>
+
+	<div class="moves">
+		<button class="btn" id="btnR">R</button>
+		<button class="btn" id="btnL">L</button>
+		<button class="btn" id="btnU">U</button>
+		<button class="btn" id="btnD">D</button>
+		<button class="btn" id="btnF">F</button>
+		<button class="btn" id="btnB">B</button>
+		<br>
+		<button class="btn" id="btnRp">R'</button>
+		<button class="btn" id="btnLp">L'</button>
+		<button class="btn" id="btnUp">U'</button>
+		<button class="btn" id="btnDp">D'</button>
+		<button class="btn" id="btnFp">F'</button>
+		<button class="btn" id="btnBp">B'</button>
+	</div>
+
+	<div class="rotXY">
+		<button class="btn" id="upBtn">
+			<i class="fa fa-arrow-up"></i>
+		</button>
+		<button class="btn" id="leftBtn">
+			<i class="fa fa-arrow-left"></i>
+		</button>
+		<button class="btn" id="rightBtn">
+			<i class="fa fa-arrow-right"></i>
+		</button>
+		<button class="btn" id="downBtn">
+			<i class="fa fa-arrow-down"></i>
+		</button>
+	</div>
+
+	<div class="rotZ">
+		<button class="btn" id="scramb">
+			<i class="fa fa-puzzle-piece"></i>
+		</button>
+		<button class="btn" id="Zrot">
+			<i class="fa fa-undo"></i>
+		</button>
+		<button class="btn" id="rotZ">
+			<i class="fa fa-undo"></i>
+		</button>
+	</div>
+
+<script type="text/javascript" src="script.js"></script>
+</body>
+</html>

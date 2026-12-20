@@ -1,0 +1,131 @@
+:root{
+	--size: 60px;
+}
+
+body{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	background-image: radial-gradient(cyan, dodgerblue);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+.heading{
+	font-family: 'Comic Sans MS';
+	font-family: 'Magneto';
+	font-size: 50px;
+	text-align: center;
+	margin: 15px;
+}
+.cube{
+	margin: 30vh 45%;
+	transform: rotate3d(1,1,1,-25deg);
+	transform-origin: calc(var(--size)/2) calc(var(--size)/2);
+	transform-style: preserve-3d;
+	position: absolute;
+	cursor: pointer;
+}
+.piece{
+	transform-origin: calc(var(--size)/2) calc(var(--size)/2);
+	transform-style: preserve-3d;
+	position: absolute;
+	cursor: pointer;
+	transition: transform 0.2s;
+}
+.piece .faces{
+	width: calc(var(--size) - 1px);
+	height: calc(var(--size) - 1px);
+	position: absolute;
+	font-size: 50px;
+	text-align: center;
+	line-height: var(--size);
+	font-family: 'Arial Black';
+	color: black;
+	border: 1px solid black;
+	background-size: 100% 100%;
+}
+.faces.front{
+	transform: rotateY(0deg) translateZ(calc(var(--size)/2));
+}
+.faces.back{
+	transform: rotateY(180deg) translateZ(calc(var(--size)/2));
+}
+.faces.left{
+	transform: rotateY(-90deg) translateZ(calc(var(--size)/2));
+}
+.faces.right{
+	transform: rotateY(90deg) translateZ(calc(var(--size)/2));
+}
+.faces.top{
+	transform: rotateX(90deg) translateZ(calc(var(--size)/2));
+}
+.faces.bottom{
+	transform: rotateX(-90deg) translateZ(calc(var(--size)/2));
+}
+
+.r{
+	background-color: red;
+}
+.o{
+	background-color: #ff6714;
+}
+.b{
+	background-color: blue;
+}
+.g{
+	background-color: green;
+}
+.y{
+	background-color: yellow;
+}
+.w{
+	background-color: white;
+}
+
+.btn{
+	content:"\f013";
+	width: 50px;
+	height: 50px;
+	font-size: 25px;
+	text-align: center;
+	border-radius: 50%;
+	background-color: gold;
+	border: 2px solid #8000ff;
+	cursor: pointer;
+	transition: 0.2s ease-in;
+	font-weight: bold;
+	margin: 5px;
+}
+.btn:hover{
+	background-color: #ffab1a;
+}
+.moves{
+	position: absolute;
+	bottom: 7%;
+	left: 50%;
+	transform: translateX(-55%);
+}
+.rotXY{
+	position: absolute;
+	right: 20%;
+	top: 50vh;
+	transform: translateY(-60%);
+}
+.rotXY button, .rotZ button{
+	display: block;
+}
+
+.rotZ{
+	position: absolute;
+	left: 20%;
+	top: 50%;
+	transform: translateY(-60%);
+}
+#rotZ .fa{
+	transform: rotateY(180deg);
+}
+
+.hidden{
+	display: none;
+}
